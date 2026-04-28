@@ -1,0 +1,6 @@
+.env
+*.db
+__pycache__/
+*.pyc
+.ruff_cache/
+data/stock_strategy.db

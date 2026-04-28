@@ -1,0 +1,25 @@
+[project]
+name = "stock-strategy"
+version = "0.1.0"
+description = "价值投资策略融合系统 - 结合知乎博主MR Dang和奥特之父的投资理念"
+requires-python = ">=3.11"
+dependencies = [
+    "akshare>=1.14.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "requests>=2.31.0",
+    "apscheduler>=3.10.0",
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.1.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.4.0",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
